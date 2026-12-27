@@ -2,6 +2,46 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.7.10] - 2026-12-17
+
+### Security
+
+- Fix FEP-8b32 EdDSA proof bypass (high severity, [GHSA-g9cx-w6x4-9hmq](https://github.com/mastodon/mastodon/security/advisories/GHSA-g9cx-w6x4-9hmq))
+- Fix LDAP and PAM authentication bypassing security measures (high severity, [GHSA-32f6-v6fv-7vfh](https://github.com/mastodon/mastodon/security/advisories/GHSA-32f6-v6fv-7vfh))
+- Fix canonical email blocks not normalizing domain names (moderate severity, [GHSA-w3cq-4mh9-vh4c](https://github.com/mastodon/mastodon/security/advisories/GHSA-w3cq-4mh9-vh4c))
+
+### Fixed
+
+- Fix tag length limit preventing changes on already-known tags (#42393 by @ClearlyClaire)
+- Fix profile directory not returning a 404 when disabled (#42374 by @ClearlyClaire)
+
+## [4.7.9] - 2026-12-14
+
+### Security
+
+- Fix search index ingestion denial of service (#42329 and #42332 by @ClearlyClaire and @rixx)
+- Updated dependencies
+
+### Added
+
+- Add support for `revoked` and `expires` to FEP-521a keypairs (#42194 by @ClearlyClaire)
+
+## [4.7.8] - 2026-12-10
+
+### Security
+
+- Fix open redirect ([GHSA-38fc-4fgh-83hr](https://github.com/mastodon/mastodon/security/advisories/GHSA-38fc-4fgh-83hr), #42218 by @ClearlyClaire)
+- Update dependencies
+
+### Addded
+
+- Add vendored file for VCDI 2.0 JSON-LD context (#42144 by @ClearlyClaire)
+- Add forwarding of activities with FEP-8b32 Object Integrity Proofs (#41856 by @ClearlyClaire)
+
+### Fixed
+
+- Fix non-functional users being allowed to change quote interaction policies and revoke existing quotes (#42215 and #42231 by @ClearlyClaire and @RealThanhNguyxn)
+
 ## [4.7.7] - 2026-12-02
 
 ### Security
